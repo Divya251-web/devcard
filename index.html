@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DevCard - GitHub dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>DevCard</h1>
+    <p class="sub">Look up any GitHub developer.</p>
+
+    <form id="searchForm">
+      <input id="username" placeholder="GitHub username" aria-label="GitHub username" required maxlength="39" autocomplete="off">
+      <button id="searchBtn">Search</button>
+    </form>
+
+    <p id="status" role="status"></p>
+
+    <div id="result" hidden>
+      <section class="profile">
+        <img id="avatar" alt="">
+        <div>
+          <h2 id="name"></h2>
+          <a id="profileLink" target="_blank" rel="noopener"></a>
+          <p id="bio"></p>
+          <p><strong id="followers"></strong> followers · <strong id="repoCount"></strong> public repos</p>
+        </div>
+      </section>
+
+      <section>
+        <h2>Top repositories</h2>
+        <ul id="repoList"></ul>
+      </section>
+
+      <section>
+        <h2>Languages</h2>
+        <p class="note">Share of repositories by primary language (forks not counted).</p>
+        <ul id="langList"></ul>
+      </section>
+    </div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

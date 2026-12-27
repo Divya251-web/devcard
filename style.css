@@ -1,0 +1,24 @@
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #0d1117; color: #e6edf3; }
+main { max-width: 640px; margin: auto; padding: 16px; }
+h1 { margin-bottom: 0; color: #58a6ff; }
+h2 { margin: 0 0 8px; font-size: 1.1rem; }
+a { color: #58a6ff; overflow-wrap: anywhere; }
+.sub, .note { color: #9da7b3; margin-top: 4px; }
+form { display: flex; gap: 8px; }
+input { flex: 1; min-width: 0; font: inherit; padding: 10px; border-radius: 8px; border: 1px solid #30363d; background: #161b22; color: inherit; }
+button { font: inherit; padding: 10px 16px; border: 0; border-radius: 8px; background: #238636; color: #fff; cursor: pointer; }
+button:disabled { opacity: .6; cursor: wait; }
+#status.error { color: #ff7b72; }
+section { background: #161b22; border: 1px solid #30363d; border-radius: 12px; padding: 16px; margin-bottom: 14px; }
+.profile { display: flex; gap: 16px; }
+.profile div { min-width: 0; overflow-wrap: anywhere; }
+#avatar { width: 96px; height: 96px; border-radius: 50%; }
+ul { list-style: none; margin: 0; padding: 0; }
+#repoList li { padding: 10px 0; border-bottom: 1px solid #30363d; }
+#repoList small { display: block; color: #9da7b3; }
+#langList li { display: grid; grid-template-columns: 110px 1fr 45px; gap: 8px; align-items: center; margin-bottom: 8px; }
+.track { background: #30363d; border-radius: 6px; height: 10px; }
+.fill { background: #58a6ff; border-radius: 6px; height: 100%; }
+@media (max-width: 440px) { .profile { flex-direction: column; } }
